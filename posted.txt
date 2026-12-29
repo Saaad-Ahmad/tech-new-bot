@@ -42,3 +42,5 @@ https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers
 https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/	Pentagon removes Chinese RAM manufacturer CXMT from its blacklist
 https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner	Anthropic removes Claude feature that silently scanned your devices
 https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important	The movies we couldn’t stop talking about in 2026
+https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/	Anthropic removes device fingerprinting code from Claude apps following public backlash
+https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/	Here's the real reason why Apple CarPlay cuts out in some areas
