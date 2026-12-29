@@ -37,3 +37,5 @@ https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ul
 https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/	The purpose of the four colored dots button on your Samsung remote
 https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win	The AI race to where?
 https://www.theverge.com/tech/1059189/google-pixel-tag-review	The Pixel Tag is almost the best Android tracker around
+https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/	There's a good reason why USBs have decimal point formats
+https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/	Scientists turned fish cells into lasers
