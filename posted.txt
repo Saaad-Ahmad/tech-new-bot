@@ -39,3 +39,4 @@ https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-
 https://www.theverge.com/tech/1059189/google-pixel-tag-review	The Pixel Tag is almost the best Android tracker around
 https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/	There's a good reason why USBs have decimal point formats
 https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/	Scientists turned fish cells into lasers
+https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/	Pentagon removes Chinese RAM manufacturer CXMT from its blacklist
