@@ -40,3 +40,5 @@ https://www.theverge.com/tech/1059189/google-pixel-tag-review	The Pixel Tag is a
 https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/	There's a good reason why USBs have decimal point formats
 https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/	Scientists turned fish cells into lasers
 https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/	Pentagon removes Chinese RAM manufacturer CXMT from its blacklist
+https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner	Anthropic removes Claude feature that silently scanned your devices
+https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important	The movies we couldn’t stop talking about in 2026
