@@ -46,3 +46,5 @@ https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-fr
 https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/	Here's the real reason why Apple CarPlay cuts out in some areas
 https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/	How long is a new Samsung Galaxy phone actually supposed to last?
 https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording	Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work
+https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic	The year AI hacked it all
+https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/	Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.
