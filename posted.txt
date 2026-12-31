@@ -53,3 +53,5 @@ https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-su
 https://www.theverge.com/policy/1063798/epa-web-archive-delay	The EPA won’t pull the plug on its online archive just yet
 https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/	The TVs from CES 2027 that have been announced so far
 https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/	US lists which cybersecurity standards are most at risk from AI cracking
+https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/	Amazon's “indigenous breads,” thought to be a fungus, were actually bread
+https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/	Every browser has to add this privacy switch in 2027
