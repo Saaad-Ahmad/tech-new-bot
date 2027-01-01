@@ -60,3 +60,5 @@ https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-an
 https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/	FCC grants second approval for an orbital AI data center
 https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/	Physical AI’s big year came with warning signs of a possible slowdown
 https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027	Meet the new tech laws of 2027
+https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/	Meet the NSA's top secret hidden figures: the Queens of Code
+https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/	Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach
