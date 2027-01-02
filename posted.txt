@@ -62,3 +62,5 @@ https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warn
 https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027	Meet the new tech laws of 2027
 https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/	Meet the NSA's top secret hidden figures: the Queens of Code
 https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/	Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach
+https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder	Plaud says a hacker may have accessed your private recordings and conversations
+https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/	Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor
