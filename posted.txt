@@ -64,3 +64,5 @@ https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-
 https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/	Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach
 https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder	Plaud says a hacker may have accessed your private recordings and conversations
 https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/	Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor
+https://www.engadget.com/2357370/unique-claude-ai-features-should-be-using/	4 unique Claude AI features you should be using
+https://www.engadget.com/2357228/best-smartphones-engadget-reviewed-2026/	5 of the best smartphones we reviewed in 2026
